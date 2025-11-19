@@ -1,0 +1,64 @@
+############################################
+### 🚀 CREATE AI GURU IMAGE JOB
+############################################
+POST http://localhost:4000/api/image
+Content-Type: application/json
+
+{
+  "prompt": "self-portrait of a woman in neon lighting",
+  "providerId": "ai-gurulab-image",
+  "options": {
+    "width": 1024,
+    "height": 1024,
+    "model": "sdxl",
+    "aspectRatio": "1:1"
+  }
+}
+
+###
+
+############################################
+### 🔍 CHECK IMAGE JOB STATUS 
+### (replace 1 with real jobId)
+############################################
+GET http://localhost:4000/api/jobs/image/1
+
+###
+
+############################################
+### 🔊 CREATE AI GURU AUDIO JOB
+############################################
+POST http://localhost:4000/api/audio
+Content-Type: application/json
+
+{
+  "text": "Hello from AI Guru Lab!",
+  "providerId": "ai-gurulab"
+}
+
+###
+
+############################################
+### 🎧 CHECK AUDIO JOB STATUS
+############################################
+GET http://localhost:4000/api/jobs/audio/1
+
+###
+
+############################################
+### 🎬 CREATE MOCK VIDEO JOB
+############################################
+POST http://localhost:4000/api/video
+Content-Type: application/json
+
+{
+  "prompt": "A robot dancing with lasers",
+  "providerId": "mock-video"
+}
+
+###
+
+############################################
+### 📊 CHECK VIDEO JOB STATUS
+############################################
+GET http://localhost:4000/api/jobs/video/1
